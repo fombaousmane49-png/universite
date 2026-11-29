@@ -46,7 +46,7 @@ public class EtudiantController {
 	private void trouverEtudiant() throws SQLException {
 		int id = ev.donnerId();
 		Etudiant e = ed.getById(id);
-		System.out.println(e);
+		System.out.println(e.toString());
 	}
 
 	private void ajouterEtudiant() throws SQLException {
