@@ -1,6 +1,5 @@
-package controller;
+package view;
 import dao.EtudiantDao;
-import view.EtudiantView;
 
 import java.sql.SQLException;
 
